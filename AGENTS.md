@@ -29,7 +29,7 @@ A drop-and-merge browser game built with a parent and two kids. It has a spooky 
 - After a stir, a drawn black-cat silhouette walks across the ground and meows. The spoon falls back
   when a Skull or better is brewed (`SPOON_RETURN_TIER`).
 - `?autoplay` makes the game play itself; `?debug` (or autoplay) exposes `window.brew` test hooks.
-- Deployed on GitHub Pages from `main` at the repo root: https://braickish.github.io/witches-brew/
+- Deployed on GitHub Pages from `main` at the repo root: https://braickish.com/witches-brew/ (the old braickish.github.io address redirects there; the functions allow both, in `_shared/http.js`)
 - Leaderboard: hosted Supabase project `dcbuizimphwlnajjtsfe` (`witches-brew`), separate from spigots. `leaderboard.js` is the
   browser side; the server is two edge functions (`start-run`, `submit-score`) and one migration. The public key can only read
   visible scores; only the functions can write.

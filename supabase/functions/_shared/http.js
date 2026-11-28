@@ -1,10 +1,10 @@
 // What both leaderboard functions need to answer the browser.
-const ALLOWED_ORIGIN = /^(https:\/\/braickish\.github\.io|http:\/\/localhost:\d+)$/;
+const ALLOWED_ORIGIN = /^(https:\/\/(www\.)?braickish\.com|https:\/\/braickish\.github\.io|http:\/\/localhost:\d+)$/; // (braickish.com since the org site moved there; github.io redirects)
 
 function corsHeaders(req) {
   const origin = req.headers.get('origin') ?? '';
   return {
-    'Access-Control-Allow-Origin': ALLOWED_ORIGIN.test(origin) ? origin : 'https://braickish.github.io',
+    'Access-Control-Allow-Origin': ALLOWED_ORIGIN.test(origin) ? origin : 'https://braickish.com',
     'Access-Control-Allow-Methods': 'POST, OPTIONS',
     'Access-Control-Allow-Headers': 'content-type',
     Vary: 'Origin',
